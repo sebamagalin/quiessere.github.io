@@ -8,7 +8,6 @@ import { ShoppingBag, Menu, Instagram, Facebook, Twitter } from "lucide-react"
 
 import { Button } from "@/components/ui/button"
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet"
-import { ThemeProvider } from "@/components/theme-provider"
 
 const inter = Inter({ subsets: ["latin"] })
 
@@ -27,9 +26,8 @@ export default function RootLayout({
   return (
     <html lang="es">
       <body className={inter.className}>
-        <ThemeProvider attribute="class" defaultTheme="light" enableSystem disableTransitionOnChange>
-          <div className="flex min-h-screen flex-col">
-            <header className="sticky top-0 z-50 w-full border-b bg-white">
+        <div className="flex min-h-screen flex-col">
+          <header className="sticky top-0 z-50 w-full border-b bg-white">
               <div className="container flex h-16 items-center px-4 sm:px-6">
                 <Sheet>
                   <SheetTrigger asChild>
@@ -193,8 +191,7 @@ export default function RootLayout({
                 </div>
               </div>
             </footer>
-          </div>
-        </ThemeProvider>
+        </div>
       </body>
     </html>
   )
